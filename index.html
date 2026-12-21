@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Diamond Index · Baseball Data Analytics</title>
+  <link rel="icon" href="docs/baseball.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="engine.js"></script>
+  <script defer src="view.js"></script>
+  <script defer src="fitted.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to workspace</a>
+  <header>
+    <div class="wrap">
+      <div class="brand"><img width="40" height="40" src="docs/baseball.svg" alt=""> Diamond Index</div>
+      <nav aria-label="Workspace"><button data-action="go" data-value="0">Seasons</button><button data-action="go" data-value="1">Fielding</button><button data-action="go" data-value="2">Models</button></nav>
+      <button id="reset" title="Restore the sample data">Reset demo</button>
+    </div>
+  </header>
+  <main class="wrap" id="main" tabindex="-1"></main>
+  <div id="notice" role="status"></div>
+  <footer class="wrap"><span>Diamond Index &nbsp; / &nbsp; Interactive demo</span><span>Fictional data · Changes reset on reload</span></footer>
+  <noscript>Enable JavaScript to open Diamond Index.</noscript>
+</body>
+</html>
